@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="readme-score CLI terminal report">
+  <rect width="760" height="360" rx="12" fill="#0d1117"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="22" r="6" fill="#27c93f"/>
+  <text x="380" y="26" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" text-anchor="middle">readme-score — terminal audit</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
+    <text x="24" y="60" fill="#58a6ff">$ readme-score README.md</text>
+    <text x="24" y="88" fill="#f0f6fc" font-weight="bold">README Score Report: README.md</text>
+    <text x="24" y="108" fill="#c9d1d9">Score: <tspan fill="#3fb950" font-weight="bold">100/100</tspan> (Grade A)</text>
+    <text x="24" y="138" fill="#8b949e">STATUS  CHECK                 PTS     DETAILS</text>
+    <text x="24" y="156" fill="#30363d">------  --------------------  ------  --------------------------------------</text>
+    <text x="24" y="178" fill="#c9d1d9"><tspan fill="#3fb950">PASS</tspan>    Title &amp; Value Prop    15/15   # readme-score-cli</text>
+    <text x="24" y="198" fill="#c9d1d9"><tspan fill="#3fb950">PASS</tspan>    Status Badges         10/10   4 badges found</text>
+    <text x="24" y="218" fill="#c9d1d9"><tspan fill="#3fb950">PASS</tspan>    Install / Quickstart  15/15   Section + copy-paste install command</text>
+    <text x="24" y="238" fill="#c9d1d9"><tspan fill="#3fb950">PASS</tspan>    Usage Examples        15/15   3 code blocks documented</text>
+    <text x="24" y="258" fill="#c9d1d9"><tspan fill="#3fb950">PASS</tspan>    Visual / Screenshot   15/15   1 visual asset(s) detected</text>
+    <text x="24" y="278" fill="#c9d1d9"><tspan fill="#3fb950">PASS</tspan>    Demo / Docs Links     10/10   2 demo/docs link(s)</text>
+    <text x="24" y="298" fill="#c9d1d9"><tspan fill="#3fb950">PASS</tspan>    License Section       10/10   License documented</text>
+    <text x="24" y="318" fill="#c9d1d9"><tspan fill="#3fb950">PASS</tspan>    Contributing Guide    10/10   Contributing section present</text>
+    <text x="24" y="344" fill="#3fb950">All checks passed! Your README is launch-ready.</text>
+  </g>
+</svg>
